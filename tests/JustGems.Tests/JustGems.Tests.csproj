@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Console program that starts Rhino without a window and checks the geometry. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <!-- .NET cannot start a program that depends on a .rhp file, so the sources are compiled in. -->
+  <ItemGroup>
+    <Compile Include="..\..\src\JustGems\Core\**\*.cs" LinkBase="Core" />
+  </ItemGroup>
+
+</Project>

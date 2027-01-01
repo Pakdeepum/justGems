@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/JustGems/JustGems.csproj" />
+  <Project Path="src/JustGems.Grasshopper/JustGems.Grasshopper.csproj" />
+  <Project Path="tests/JustGems.Tests/JustGems.Tests.csproj" />
+</Solution>

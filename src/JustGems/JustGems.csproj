@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetExt>.rhp</TargetExt>
+    <Title>JustGems</Title>
+    <Description>Jewel design plugin for rhino9</Description>
+    <Version>0.1.0</Version>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+  </PropertyGroup>
+
+  <!-- RhinoAI comes with Rhino 9 and loads its own copy of the SDK. -->
+  <ItemGroup>
+    <Reference Include="RhinoAI.Sdk" HintPath="$(RhinoSystemDir)\..\Plug-ins\RhinoAI\net8.0\RhinoAI.Sdk.dll" Private="false" />
+    <EmbeddedResource Include="AI\RingFromPhoto.md" LogicalName="JustGems.AI.RingFromPhoto.md" />
+  </ItemGroup>
+
+</Project>

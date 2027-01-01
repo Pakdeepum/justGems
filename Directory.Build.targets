@@ -1,0 +1,9 @@
+<Project>
+
+  <!-- Windows Forms is only needed for System.Drawing. Its names would clash with Eto. -->
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+</Project>
