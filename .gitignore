@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Backup copies that Rhino makes
+*.3dmbak

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>JustGems.Nodes</RootNamespace>
+    <TargetExt>.gha</TargetExt>
+    <Title>JustGems for Grasshopper</Title>
+    <Description>Jewel design components for Grasshopper 1</Description>
+    <Version>0.1.0</Version>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <GrasshopperDir>$(RhinoSystemDir)\..\Plug-ins\Grasshopper</GrasshopperDir>
+  </PropertyGroup>
+
+  <!-- The geometry sources are compiled in, so the components also work when the Rhino plug-in is not loaded. -->
+  <ItemGroup>
+    <Compile Include="..\JustGems\Core\**\*.cs" LinkBase="Core" />
+    <Reference Include="Grasshopper" HintPath="$(GrasshopperDir)\Grasshopper.dll" Private="false" />
+    <Reference Include="GH_IO" HintPath="$(GrasshopperDir)\GH_IO.dll" Private="false" />
+  </ItemGroup>
+
+</Project>
